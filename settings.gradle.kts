@@ -21,4 +21,13 @@ dependencyResolutionManagement {
 
 rootProject.name = "Members"
 include(":app")
- 
+include(":feature:members")
+include(":feature:favourites")
+include(":feature:settings")
+include(":core:network")
+include(":core:database")
+include(":data:members")
+include(":data:favourites")
+include(":data:settings")
+include(":core:ui")
+include(":domain:members")
